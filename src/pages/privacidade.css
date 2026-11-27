@@ -1,0 +1,56 @@
+/* Estilos da Política de Privacidade — tipografia de leitura longa,
+   reaproveitando as variáveis de cor da landing. */
+.dp-site main h1 {
+  font-family: var(--font-d);
+  font-size: clamp(32px, 5vw, 46px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  margin: 0 0 14px;
+}
+.dp-site main h2 {
+  font-family: var(--font-d);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  margin: 44px 0 14px;
+  padding-top: 26px;
+  border-top: 1px solid var(--line);
+}
+.dp-site main h2:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+  margin-top: 0;
+}
+.dp-site main p {
+  color: #c3c9cd;
+  font-size: 15.5px;
+  line-height: 1.75;
+  margin: 0 0 16px;
+}
+.dp-site main ul {
+  margin: 0 0 16px;
+  padding-left: 22px;
+  color: #c3c9cd;
+  font-size: 15.5px;
+  line-height: 1.75;
+}
+.dp-site main li {
+  margin-bottom: 9px;
+}
+.dp-site main strong {
+  color: #fff;
+  font-weight: 600;
+}
+.dp-site main a {
+  color: var(--lime);
+}
+.dp-site .ph-box p {
+  color: var(--lime);
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+.dp-site .ph-box strong {
+  color: var(--lime);
+}
